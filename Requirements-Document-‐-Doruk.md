@@ -1,4 +1,5 @@
 Functional Requirements
+
 FR-1 Users will authenticate with their username and passwords which they set during registration
 
 FR-2 There are 4 types of users -looking from a community perspective-:
