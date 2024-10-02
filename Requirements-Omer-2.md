@@ -1,0 +1,120 @@
+# Software Requirements Specification (SRS) for Community-Building Platform
+
+---
+
+## 1. Introduction
+
+This document outlines the functional requirements for a community-building platform. The platform supports various user roles and offers features for community creation, content posting, and moderation. It aims to facilitate dynamic engagement while ensuring privacy, moderation, and content control.
+
+## 2. Functional Requirements
+
+### 2.1 Authentication and User Management
+
+1. **User Registration and Login**  
+   - Users shall be able to register using a valid email address and a strong password containing at least 12 characters, including at least one special character (*.-!@?).
+   - Users shall be able to log in using their email and password.
+   - Users shall be able to reset their password via a password recovery process sent to their registered email address.
+   - Users shall be able to create and edit their profile, including setting a display name, avatar, "about me" section, title/profession, birthday, living location, and profile picture.
+   - Users shall be able to change their nickname to a unique nickname.
+   - Users shall have the option to participate anonymously.
+
+2. **User Roles**  
+   - The platform shall support four types of users:
+     - **Non-Members/Wanderers**: Can view public content but cannot access private communities.
+     - **Members**: Can access and participate in public or private communities, create posts, and comment on posts.
+     - **Moderators**: Assigned by community owners to manage posts, comments, templates, and community members.
+     - **Owners**: Creators of a community, who manage moderators and community settings, including ownership transfer.
+
+3. **Profile Features**  
+   - Users shall be able to follow other users and see their activities on a personal feed.
+
+### 2.2 Community Management
+
+1. **Community Creation and Membership**  
+   - Users shall be able to create a new community by providing a unique name, description, and selecting the type (public or private).
+   - Users shall be able to join public communities directly.
+   - Users shall be able to join private communities based on invitations or by submitting a join request.
+   - Community owners shall be able to accept or reject join requests for private communities.
+   - Community owners shall be able to transfer ownership to another member.
+   - Community owners shall not be allowed to leave the community without transferring ownership.
+   - Community owners shall be able to archive communities, instead of deleting them, to preserve user-generated content.
+   - The platform's front page shall display a mix of popular, recently active, and newly created communities.
+
+2. **Community Roles and Permissions**  
+   - **Owner**: Manages the community, assigns moderators, and transfers ownership. Cannot delete communities but can archive them.
+   - **Moderator**: Manages posts, comments, and membership in the community. Can create and edit post templates and invite members.
+   - **Members**: Can create posts, comment, and interact within the community.
+
+3. **Community Rules and Moderation**  
+   - Community owners and moderators shall be able to publish and edit community rules.
+   - Moderators shall be able to kick community members (excluding other moderators and owners).
+   - Owners shall be able to kick moderators.
+   - Owners and moderators shall be able to delete posts or comments that violate community rules.
+   - Owners and moderators shall be able to ban users who break community rules.
+
+4. **Privacy and Invitations**  
+   - Private communities require an invitation or join request for membership.
+   - Community owners and moderators shall be able to invite users to join private communities.
+
+### 2.3 Post and Content Management
+
+1. **Post Templates**  
+   - Community moderators shall be able to create and customize post templates. Templates shall include:
+     - **Field Name**: Describes the type of content.
+     - **Data Type**: Supports W3C and XSD data types such as text, images, videos, URLs, documents, dates, geolocation, and tags.
+     - **Requirement Status**: Indicates whether the field is required or optional.
+   - Each community shall have its own set of post templates.
+   - Users shall be able to create posts using a default or a customized post template. The default template shall include:
+     - Required field "Title" (text, max 50 characters).
+     - Optional field "Description" (text, max 300 characters).
+     - Optional field "Photo" (JPEG, JPG, PNG).
+     - Optional field "Location" (geolocation format).
+
+2. **Posting and Interaction**  
+   - Users shall be able to create posts using post templates.
+   - Posts shall display information such as the creator, timestamp, and upvote/downvote counts.
+   - Users shall be able to edit or delete their own posts, with an "edited" label displayed on modified content.
+   - Users shall be able to comment on posts, reply to comments, and edit or delete their own comments. Edited comments shall be labeled as "edited."
+   - Users shall be able to upvote or downvote posts and comments.
+
+3. **Sorting and Filtering**  
+   - Users shall be able to sort posts within a community by most viewed, most commented, most starred, or date of publication (default).
+   - Users shall be able to view their post history, starred posts, and commented posts in their profile, sorted by date.
+   - Users shall be able to perform basic and advanced searches across communities, users, posts, and specific data fields within posts.
+
+4. **Content Archiving and Reporting**  
+   - Data, including communities and posts, shall not be deleted but archived to prevent loss of user-generated content.
+   - Offensive or harmful content shall be deleted by moderators following community guidelines.
+   - The system shall include a reporting mechanism for users to flag unwanted content for review by moderators.
+
+### 2.4 User Engagement and Analytics
+
+1. **Trending and Popular Content**  
+   - The system shall highlight popular communities and content based on user engagement metrics.
+   - Users shall see promoted, low-engagement communities on the homepage if they are not following any communities.
+
+2. **Activity Feed**  
+   - Users shall be able to see the activities of users they follow on their personal feed.
+
+3. **Reporting System**  
+   - The platform shall provide a reporting system for usage statistics, including trending communities and other analytics.
+
+### 2.5 System Constraints and Limitations
+
+1. **Direct Messaging**  
+   - The platform shall not provide a direct messaging feature between users.
+
+2. **Content Labeling**  
+   - Updated posts and comments shall be labeled as "edited" to indicate modifications.
+
+3. **Privacy Considerations**  
+   - Users shall have the option to participate anonymously.
+   - Community owners shall be able to define and update the privacy policy for their communities.
+
+---
+
+## 3. Summary
+
+This document consolidates the functional requirements for a community-building platform, including features for user authentication, profile management, community creation, content posting, and moderation. It emphasizes community engagement, content control, and user privacy while providing flexibility for different user roles and responsibilities.
+
+---
