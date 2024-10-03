@@ -78,9 +78,12 @@ This document outlines the functional requirements for a community-building plat
    - Users shall be able to upvote or downvote posts and comments.
 
 3. **Sorting and Filtering**  
-   - Users shall be able to sort posts within a community by most viewed, most commented, most starred, or date of publication (default).
-   - Users shall be able to view their post history, starred posts, and commented posts in their profile, sorted by date.
-   - Users shall be able to perform basic and advanced searches across communities, users, posts, and specific data fields within posts.
+   - Users shall be able to sort posts within a community by most viewed, most commented,or date of publication (default).
+   - Users shall be able to view their post history and commented posts in their profile, sorted by date.
+   - Users shall be able to search for communities and posts by title description,creator and created date
+   - Users shall be able to advance search for posts by post template
+
+
 
 4. **Content Archiving and Reporting**  
    - Data, including communities and posts, shall not be deleted but archived to prevent loss of user-generated content.
