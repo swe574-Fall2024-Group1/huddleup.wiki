@@ -47,8 +47,8 @@ This document outlines the functional requirements for a community-building plat
 
 3. **Community Rules and Moderation**  
    - Community owners and moderators shall be able to publish and edit community rules.
-   - Moderators shall be able to kick community members (excluding other moderators and owners).
-   - Owners shall be able to kick moderators.
+   - Moderators shall be able to dismiss community members (excluding other moderators and owners).
+   - Owners shall be able to dismiss moderators.
    - Owners and moderators shall be able to delete posts or comments that violate community rules.
    - Owners and moderators shall be able to ban users who break community rules.
 
@@ -59,12 +59,13 @@ This document outlines the functional requirements for a community-building plat
 ### 2.3 Post and Content Management
 
 1. **Post Templates**  
-   - Community moderators shall be able to create and customize post templates. Templates shall include:
+   - Community moderators shall be able to create community specific templates. These templates shall include:
      - **Field Name**: Describes the type of content.
      - **Data Type**: Supports W3C and XSD data types such as text, images, videos, URLs, documents, dates, geolocation, and tags.
      - **Requirement Status**: Indicates whether the field is required or optional.
-   - Each community shall have its own set of post templates.
-   - Users shall be able to create posts using a default or a customized post template. The default template shall include:
+   - A community specific template shall only be available for the community where it is created.
+   - Users shall be able to create posts using a default template or community specific templates.
+   - The default template shall include:
      - Required field "Title" (text, max 50 characters).
      - Optional field "Description" (text, max 300 characters).
      - Optional field "Photo" (JPEG, JPG, PNG).
@@ -80,39 +81,29 @@ This document outlines the functional requirements for a community-building plat
 3. **Sorting and Filtering**  
    - Users shall be able to sort posts within a community by most viewed, most commented,or date of publication (default).
    - Users shall be able to view their post history and commented posts in their profile, sorted by date.
-   - Users shall be able to search for communities and posts by title description,creator and created date
-   - Users shall be able to advance search for posts by post template
+   - Users shall be able to search via basic search by giving full or partial name for communities and by giving full or partial title, description, creator or created date for posts.
+   - Users shall be able to search via advanced search for posts by selecting the template, and the filling the fields of their choose.
 
 
 
 4. **Content Archiving and Reporting**  
-   - Data, including communities and posts, shall not be deleted but archived to prevent loss of user-generated content.
+   - Communities and posts, which do not include harmful content, shall not be deleted but archived to prevent loss of user-generated content.
    - Offensive or harmful content shall be deleted by moderators following community guidelines.
-   - The system shall include a reporting mechanism for users to flag unwanted content for review by moderators.
+   - The system shall include a reporting mechanism for users to flag unwanted content to be reviewed by moderators.
 
 ### 2.4 User Engagement and Analytics
 
 1. **Trending and Popular Content**  
-   - The system shall highlight popular communities and content based on user engagement metrics.
-   - Users shall see promoted, low-engagement communities on the homepage if they are not following any communities.
+   - The system shall highlight popular communities based on having the highest number of posts in weekly period.
+   - The system shall highlight popular posts based on having the highest number of upvotes or comments.
+   - The system shall highlight other communities to the users based on label similarity with the previously followed communities. 
+   - Users who do not follow any community or any user shall see both popular communities and low-engaged communities in homepage. Low-engaged communities shall be chosen randomly to avoid "The rich get richer".
 
 2. **Activity Feed**  
-   - Users shall be able to see the activities of users they follow on their personal feed.
+   - Users shall be able to see the user activities including posts, comments, and upvotes/downvotes of the users they follow on their personal feed.
 
 3. **Reporting System**  
-   - The platform shall provide a reporting system for usage statistics, including trending communities and other analytics.
-
-### 2.5 System Constraints and Limitations
-
-1. **Direct Messaging**  
-   - The platform shall not provide a direct messaging feature between users.
-
-2. **Content Labeling**  
-   - Updated posts and comments shall be labeled as "edited" to indicate modifications.
-
-3. **Privacy Considerations**  
-   - Users shall have the option to participate anonymously.
-   - Community owners shall be able to define and update the privacy policy for their communities.
+   - The platform shall provide reports about usage statistics, including the most crowded communities, the most upvoted and commented posts, and the most active users based on number of posts.
 
 ---
 
