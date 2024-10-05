@@ -107,7 +107,17 @@ This document outlines the functional requirements for a community-building plat
 
 ---
 
-## 3. Summary
+## 3. System Constraints and Limitations
+1. **Direct Messaging**
+   - The platform shall not provide a direct messaging feature between users.
+2. **Content Labeling**
+   - Updated posts and comments shall be labeled as "edited" to indicate modifications.
+3. **Privacy Considerations**
+   - Users shall have the option to participate anonymously.
+   - Community owners shall be able to define and update the privacy policy for their communities.
+
+
+## 4. Summary
 
 This document consolidates the functional requirements for a community-building platform, including features for user authentication, profile management, community creation, content posting, and moderation. It emphasizes community engagement, content control, and user privacy while providing flexibility for different user roles and responsibilities.
 
