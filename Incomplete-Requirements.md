@@ -1,26 +1,29 @@
-Missing or Incomplete Functionalities:
+---
 
-User Registration (Password Complexity):
+##  Missing or Incomplete Functionalities:
 
-The register function does not enforce the password complexity requirement (12 characters, including special characters as specified in SRS 2.1.1).
-Profile Features:
+### 2.1 User Registration (Password Complexity)
+- **Password complexity not enforced** in `register` (12 characters, special characters, etc., as per SRS 2.1.1).
 
-Edit Profile: There is no functionality for users to edit their profile, including updating display name, avatar, bio, etc. (SRS 2.1.4).
-Change Nickname: No function allows users to change their nickname (SRS 2.1.5).
-Anonymous Participation: There is no implementation that allows users to participate anonymously (SRS 2.1.6).
-Post Templates:
+### 2.2 Profile Features
+- **Edit Profile**: Missing functionality for users to update profile fields (SRS 2.1.4).
+- **Change Nickname**: No endpoint to change user nickname (SRS 2.1.5).
+- **Anonymous Participation**: No implementation allowing anonymous participation (SRS 2.1.6).
 
-Default Post Template: The default post template (with fields like "Title," "Description," and "Photo") mentioned in SRS 2.3.1 is not enforced. The create_template function provides custom templates but no default template handling.
-Community Moderation:
+### 2.3 Post Templates
+- **Default Post Template**: No enforcement of default template with fields like "Title," "Description," and "Photo" (SRS 2.3.1).
 
-Publish and Edit Community Rules: No functions handle publishing or editing community rules (SRS 2.2.3).
-Ban Users for Rule Violations: Although there is a ban_user function, it does not check for violations of community rules as mentioned in SRS 2.2.3.
-Content Reporting:
+### 2.4 Community Moderation
+- **Publish/Edit Community Rules**: Missing feature for publishing and editing community rules (SRS 2.2.3).
+- **Ban Users for Rule Violations**: No checks for banning based on rule violations (SRS 2.2.3).
 
-There is no implementation for reporting harmful or offensive content for review by moderators (SRS 2.3.4).
-Post Sorting:
+### 2.5 Content Reporting
+- **Content Reporting System**: Missing reporting mechanism for harmful or offensive content (SRS 2.3.4).
 
-While there is sorting by createdAt in get_community_posts, sorting by most viewed or most commented posts is missing (SRS 2.3.3).
-Analytics:
+### 2.6 Post Sorting
+- **Post Sorting by Views or Comments**: Missing sorting by most viewed or most commented posts (SRS 2.3.3).
 
-Reports on Most Active Users, Most Commented Posts, etc.: There are no endpoints providing these analytics as mentioned in SRS 2.4.3.
+### 2.7 Analytics
+- **Reports on Active Users and Popular Content**: No endpoints for usage statistics like active users, most commented posts, etc. (SRS 2.4.3).
+
+---
