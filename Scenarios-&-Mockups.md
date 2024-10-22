@@ -106,3 +106,41 @@ Once the user is satisfied with the photo, the written content, and the metadata
 ---
 
 This post creation screen mockup is designed to streamline the process of sharing plant identification requests, making it easy for users to provide detailed posts while reducing the need for manual input.
+
+# 5.User Profile
+## Scenario: 
+Badges that user earned from different communities are listed on the user profile page.
+
+
+![w1](https://github.com/user-attachments/assets/ad00dd35-6e86-4bf5-a3ce-bc3464bc7da7)
+![w2](https://github.com/user-attachments/assets/15397706-deee-4b67-bbf7-6a9e0f8fe209)
+# 6.Activity Feed
+
+![w3](https://github.com/user-attachments/assets/6bd92154-a9d2-48a5-bf34-401e1f1688d5)
+![w4](https://github.com/user-attachments/assets/96d565ad-e33e-4c37-92f7-a558c8961583)
+# 7.Badges
+## Manuel Badge Scenario: 
+The community owner Alan wants to create a Community Specific Badge, therefore he goes to the Badge Management.
+
+![w5](https://github.com/user-attachments/assets/a21d12a6-22aa-42f2-bcec-3a8783d43762)
+## Community Specific Badges - Automatic Badges with Predefined Criteria Scenario:
+### Scenario 1:
+The community owner Alan, creates community specific badge for the community Travel for Food.
+![Group 9](https://github.com/user-attachments/assets/d1432615-3232-4ce8-8477-7ded0c98e0fd)
+Ali has been a member of HuddleUp for a while now, primarily engaging with the “Travel for Food” community. He has been posting food recommendations from different locations.When he posted Köskeroglu post, he has earned the "Gourmet" badge, which is given to users by specifically posting food recommendations from 30 different locations.
+![Group 4](https://github.com/user-attachments/assets/9d320c4b-d3c2-405c-aa2a-1cff0ad5c85b)
+![Group 26 (1)](https://github.com/user-attachments/assets/b8484aca-0525-4404-9de2-1c7d8f00103a)
+### Scenario 2:
+The community owner Fred, creates community specific badge for the community Chill Soundscape.
+![w7](https://github.com/user-attachments/assets/96c42f47-08d0-46df-83fa-366a787c937c)
+
+Sarah, a passionate ambient music creator, posts her music composition “Echoes of Yesterday”. As days pass, Sarah's post gains attention. The upvotes climbs to 1,000. Therefore, the system assigns "Soul Whisperer" badge to her.
+
+![w8](https://github.com/user-attachments/assets/20ec15f3-103c-4a2b-94b4-eec53d3277f3)
+
+## Community Specific Badges - Manual Badges:
+### Scenario: 
+In the "Healthy Living" community, owner Jamie decides to award the "Creative Genius" badge to member Alex for consistently sharing innovative recipes that have garnered enthusiastic responses from other members.
+After noticing that Alex's unique smoothie recipes not only received over 100 upvotes but also sparked a lively discussion on nutrient combinations, Jamie opens the badge assignment modal.
+
+![w9](https://github.com/user-attachments/assets/6f0d2502-126d-4f6c-9796-c0deaf6f5bf3)
