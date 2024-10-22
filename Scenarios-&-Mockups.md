@@ -1,10 +1,4 @@
-###  1. Activity Feed
-###  2. User Profile
-###  3. Recommendation Page
-###  4. Badges
-
-
-#  Coffee Fortune Telling
+# 1. Coffee Fortune Telling
 ## Scenario Overview
 A user joins a coffee fortune-telling community, uploads a photo of their coffee cup, and asks the community for opinions about their fortune based on the coffee grounds.
 
@@ -35,7 +29,7 @@ This page encourages community members to engage with the user's coffee post and
 
 ------
 
-# Create Book Discussion Template
+# 2. Create Book Discussion Template
 ![mockups](https://github.com/user-attachments/assets/c75a4587-4f90-45d6-9a3b-7910336072a2)
 
 ## Step 1 - Access the Template Dashboard
@@ -64,7 +58,7 @@ He clicks "Create Template." The new "Book Club Discussion" template now appears
 -----
 
 
-# Post Creation Screen - Plant Identification Community
+# 3. Post Creation Screen - Plant Identification Community
 
 This wiki page provides an overview of the post creation screen mockup designed for the Plant Identification Community app. The screen allows users to easily capture and share plant photos for identification by other community members.
 
