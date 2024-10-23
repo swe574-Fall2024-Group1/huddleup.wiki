@@ -142,12 +142,9 @@ This document outlines the functional requirements for a community-building plat
      - Recency: Showing the latest communities or users active within a selected timeframe.
 
 ### 2.6 Badge System
+The platform shall support two types of badges, default badges and community specific badges. Default badges are the badges that the system automatically gives to the members with a certain pre-defined criteria which are common among communities. The community specific badges can be both manual and automatic.
 
-1. **General**
-   - The platform shall support two types of badges, default badges and community specific badges. Default badges are the badges that the system automatically gives to the members with a certain pre-defined criteria which are common among communities. The community specific badges can be both manual and automatic.
-  - All types of badges shall be listed in the user profile.
-
-2. **Default Badges**
+1. **Default Badges**
    - Default badges shall be assigned automatically by the system when a user meets the specific criteria for each badge.
    - Default badges shall include:
      - Template Creator: Automatically assigned when a user creates 5 post templates, each used by over 100 community members.
@@ -162,7 +159,22 @@ This document outlines the functional requirements for a community-building plat
    - Manual badges shall be unique to each community and not transferable across communities.
 
 2.2. **Automatic Badges**
-   - 
+   - Community owners shall be able to create community-specific automatic badges by defining the following:
+     - Badge Name: A unique name for the badge.
+     - Description: A short description of what the badge represents.
+     - Criteria: The rules or conditions under which the system will automatically assign the badge to members. The criteria shall include:
+       - Number of posts
+       - Number of comments
+       - Number of upvotes
+       - Number of locations
+   - Once the owner defines the criteria, the system shall automatically track the activities of the members and assign the badge when the conditions are met.
+   - Community-specific badges shall only be valid within the community that created them, and they will not appear in other communities.
+
+3. **Badge Display**
+   - Users shall be able to view all badges they have earned, both default and community specific badges, on their profile.
+   - Each badge shall include its name, description, and the community where it was earned.
+   - Badges shall also be visible on a user’s profile when viewed by others, providing social recognition for contributions across different communities.
+   - The users shall be able to select top 3 community specific badges that they earned so that these badges can be highlighted near their names in all activities of the user inside the community.
 
 ## 3. System Constraints and Limitations
 1. **Direct Messaging**
