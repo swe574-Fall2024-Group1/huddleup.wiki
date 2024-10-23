@@ -153,22 +153,23 @@ The platform shall support two types of badges, default badges and community spe
      - Problem Solver: Automatically assigned when a user provides solutions to over 50 community questions with a 90% helpfulness rate.
 
 2. **Community-Specific Badges**
-2.1. **Manual Badges**
-   - Community owners shall be able to create manual badges with a unique name and description.
-   - Community owners shall be able to assign these badges to any member of their community as a form of personalized recognition.
-   - Manual badges shall be unique to each community and not transferable across communities.
+   
+   2.1. Manual Badges
+      - Community owners shall be able to create manual badges with a unique name and description.
+      - Community owners shall be able to assign these badges to any member of their community as a form of personalized recognition.
+      - Manual badges shall be unique to each community and not transferable across communities.
 
-2.2. **Automatic Badges**
-   - Community owners shall be able to create community-specific automatic badges by defining the following:
-     - Badge Name: A unique name for the badge.
-     - Description: A short description of what the badge represents.
-     - Criteria: The rules or conditions under which the system will automatically assign the badge to members. The criteria shall include:
-       - Number of posts
-       - Number of comments
-       - Number of upvotes
-       - Number of locations
-   - Once the owner defines the criteria, the system shall automatically track the activities of the members and assign the badge when the conditions are met.
-   - Community-specific badges shall only be valid within the community that created them, and they will not appear in other communities.
+   2.2. Automatic Badges
+      - Community owners shall be able to create community-specific automatic badges by defining the following:
+        - Badge Name: A unique name for the badge.
+        - Description: A short description of what the badge represents.
+        - Criteria: The rules or conditions under which the system will automatically assign the badge to members. The criteria shall include:
+          - Number of posts
+          - Number of comments
+          - Number of upvotes
+          - Number of locations
+      - Once the owner defines the criteria, the system shall automatically track the activities of the members and assign the badge when the conditions are met.
+      - Community-specific badges shall only be valid within the community that created them, and they will not appear in other communities.
 
 3. **Badge Display**
    - Users shall be able to view all badges they have earned, both default and community specific badges, on their profile.
