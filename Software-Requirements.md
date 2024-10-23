@@ -84,8 +84,6 @@ This document outlines the functional requirements for a community-building plat
    - Users shall be able to search via basic search by giving full or partial name for communities and by giving full or partial title, description, creator or created date for posts.
    - Users shall be able to search via advanced search for posts by selecting the template, and the filling the fields of their choose.
 
-
-
 4. **Content Archiving and Reporting**  
    - Communities and posts, which do not include harmful content, shall not be deleted but archived to prevent loss of user-generated content.
    - Offensive or harmful content shall be deleted by moderators following community guidelines.
@@ -93,19 +91,55 @@ This document outlines the functional requirements for a community-building plat
 
 ### 2.4 User Engagement and Analytics
 
-1. **Trending and Popular Content**  
-   - The system shall highlight popular communities based on having the highest number of posts in weekly period.
+1. **Activity Feed**  
+   - In community page, users shall be able to see the other user activities including creating posts, claiming badge, joining the community.
+   - Activity feed shall include how much time passed in a relative format like "2 days ago", "1 minute ago". 
+   - Activity feed shall include last 1 week period.
+
+2. **Reporting System**  
+   - The platform shall provide reports about usage statistics, including the most crowded communities, the most upvoted and commented posts, and the most active users based on number of posts.
+
+3. **Trending and Popular Content**  
+   - The system shall highlight popular communities based on having the highest number of posts in a weekly period.
    - The system shall highlight popular posts based on having the highest number of upvotes or comments.
    - The system shall highlight other communities to the users based on label similarity with the previously followed communities. 
    - Users who do not follow any community or any user shall see both popular communities and low-engaged communities in homepage. Low-engaged communities shall be chosen randomly to avoid "The rich get richer".
 
-2. **Activity Feed**  
-   - Users shall be able to see the user activities including posts, comments, and upvotes/downvotes of the users they follow on their personal feed.
 
-3. **Reporting System**  
-   - The platform shall provide reports about usage statistics, including the most crowded communities, the most upvoted and commented posts, and the most active users based on number of posts.
+### 2.5 Community and User Recommendation System
 
----
+1. **Community Tagging System**
+
+   - Community owners shall be able to create and manage tags that describe the themes, topics, or activities relevant to their community like "Technology", "Music", "Game".
+   - Tags shall be visible on the community profile page and searchable by users.
+   - The platform shall allow maximum 10 tags that a community can have.
+   - Name of the community tags shall not be editable.
+
+2. **User Profile and Community Tags**
+   - Users' profiles shall display the tags associated with the communities they follow, reflecting their areas of interest.
+   - Tags on a user’s profile shall automatically update when they join or leave communities.
+   - Users shall be able to view and search for other users based on community tags in their profile.
+
+3. **Community Recommendation System**
+   - The platform shall recommend communities to users based on the tags of the communities they currently follow.
+   - Community recommendations shall appear on the community discovery page, prioritized by:
+     - Common Tags: Communities that share tags with the ones a user follows.
+     - Popular and Active Communities: Communities with a high number of members or recent activity, filtered by shared tags.
+     - Recently Created Communities: New communities with shared tags shall be highlighted for users who follow similar tags.
+
+4. **User Recommendation System**
+   - The platform shall recommend users to follow based on the communities they both follow and the tags associated with their profiles.
+   - Users shall be able to see a “Users You May Want to Follow” section, which suggests users with:
+     - Shared Community Tags: Other users who follow similar communities based on tags.
+     - Mutual Follows: Users followed by people the current user already follows.
+     - Top Contributors: Users who have created popular posts or comments in communities with shared tags.
+   - Recommendations shall be updated regularly to reflect changes in user behavior (e.g., joining new communities, following new users).
+
+5. **Recommendation Filtering**
+   - Users shall be able to filter the community and user recommendations by:
+     - Tag Relevance: Displaying only those recommendations that match a specific tag or set of tags.
+     - Activity Level: Prioritizing communities and users with higher engagement (e.g., posts, comments, upvotes).
+     - Recency: Showing the latest communities or users active within a selected timeframe.
 
 ## 3. System Constraints and Limitations
 1. **Direct Messaging**
