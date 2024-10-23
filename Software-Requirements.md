@@ -141,6 +141,29 @@ This document outlines the functional requirements for a community-building plat
      - Activity Level: Prioritizing communities and users with higher engagement (e.g., posts, comments, upvotes).
      - Recency: Showing the latest communities or users active within a selected timeframe.
 
+### 2.6 Badge System
+
+1. **General**
+   - The platform shall support two types of badges, default badges and community specific badges. Default badges are the badges that the system automatically gives to the members with a certain pre-defined criteria which are common among communities. The community specific badges can be both manual and automatic.
+  - All types of badges shall be listed in the user profile.
+
+2. **Default Badges**
+   - Default badges shall be assigned automatically by the system when a user meets the specific criteria for each badge.
+   - Default badges shall include:
+     - Template Creator: Automatically assigned when a user creates 5 post templates, each used by over 100 community members.
+     - Community Guardian: Automatically assigned when a user helps maintain a respectful and productive community environment through moderation.
+     - Milestone Contributor: Automatically assigned when a user reaches 1,000 quality posts in the community.
+     - Problem Solver: Automatically assigned when a user provides solutions to over 50 community questions with a 90% helpfulness rate.
+
+2. **Community-Specific Badges**
+2.1. **Manual Badges**
+   - Community owners shall be able to create manual badges with a unique name and description.
+   - Community owners shall be able to assign these badges to any member of their community as a form of personalized recognition.
+   - Manual badges shall be unique to each community and not transferable across communities.
+
+2.2. **Automatic Badges**
+   - 
+
 ## 3. System Constraints and Limitations
 1. **Direct Messaging**
    - The platform shall not provide a direct messaging feature between users.
