@@ -115,10 +115,12 @@ This document outlines the functional requirements for a community-building plat
    - The platform shall allow maximum 10 tags that a community can have.
    - Name of the community tags shall not be editable.
 
-2. **User Profile and Community Tags**
-   - Users' profiles shall display the tags associated with the communities they follow, reflecting their areas of interest.
-   - Tags on a user’s profile shall automatically update when they join or leave communities.
-   - Users shall be able to view and search for other users based on community tags in their profile.
+2. **Post Tags and User Profile Updates**
+   - Users shall be able to add up to 5 tags when creating a post, describing the content or theme of the post.
+   - The post tags shall automatically be added to the profile of the user who created the post.
+   - When another user likes or comments on a post, the tags associated with that post shall automatically be added to their profile as well.
+   - Users' profiles shall display the combined tags from the communities they follow and the posts they interact with (via likes, comments, or creation), reflecting their areas of interest.
+   - Users shall be able to view and search for other users based on the collective tags in their profile.
 
 3. **Community Recommendation System**
    - The platform shall recommend communities to users based on the tags of the communities they currently follow.
@@ -140,6 +142,16 @@ This document outlines the functional requirements for a community-building plat
      - Tag Relevance: Displaying only those recommendations that match a specific tag or set of tags.
      - Activity Level: Prioritizing communities and users with higher engagement (e.g., posts, comments, upvotes).
      - Recency: Showing the latest communities or users active within a selected timeframe.
+
+6. **Initial Community Recommendation upon Login**
+
+   - Upon a user’s first login to the platform, the system shall display a branch of community recommendations based on various factors:
+     - Popularity: Communities with the highest number of members and posts shall be displayed.
+     - Recently Created Communities: New communities that have been added recently shall be highlighted.
+     - Trending Communities: Communities with a spike in user activity (e.g., high rate of post creation or interactions in the past week).
+     - Diverse Category Exposure: The system shall recommend communities from a diverse set of categories (e.g., Technology, Sports, Art) to encourage exploration.
+     - Interest Tags: If the user has previously followed topics of interest (from sign-up or other activity), communities matching these tags shall be prioritized.
+
 
 ### 2.6 Badge System
 The platform shall support two types of badges, default badges and community specific badges. Default badges are the badges that the system automatically gives to the members with a certain pre-defined criteria which are common among communities. The community specific badges can be both manual and automatic.
