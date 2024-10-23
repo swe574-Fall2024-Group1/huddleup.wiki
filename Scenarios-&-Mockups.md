@@ -150,11 +150,30 @@ After noticing that Alex's unique smoothie recipes not only received over 100 up
 Ali logs into the HuddleUp app and navigates to the "Travel for Food" community. From there, they click on the "Tags" button for managing tags.Within the  panel, Ali finds the "Tags" section. This section allows community member to create and manage tags that users can apply to their posts.Ali clicks on the "Create New Tag" button and enters the following information: Tag Name: "Turkish Street Food",Description: "We eat on the streets of Türkiye."After filling out the details, Ali saves the tag.Once the new tags are created, Ali drafts an announcement to the huddleup. The message explains the purpose of the new tags and encourages users to start tagging their posts accordingly for better visibility and organization.
 
 
+![1](https://github.com/user-attachments/assets/2222d924-86c0-4258-b0d0-1f87635bece0)
+
+![1 1](https://github.com/user-attachments/assets/29c5725f-197f-485e-be62-4a59cbbcdf4c)
+
+![1 2](https://github.com/user-attachments/assets/04f5227e-6427-4e6a-88ee-10ad9174091e)
+
 
 Sarah logs into the HuddleUp app and navigates to the "Travel for Food" community. She clicks the "Add Post" button.Sarah fills a location, restaurant name, detailing her experience with the food. Before publishing the post, Sarah sees a "Tags" section at the bottom of the post creation form. She clicks on the tag input field, and a dropdown list of available tags appears.Sarah selects the following tag from the list: French Cuisine.After assigning the tags, Sarah clicks the "Submit" button, and her post is published in the community feed. The tags are displayed under the post, and users can click on them to find related content.
 
+![2 1](https://github.com/user-attachments/assets/06949896-4765-4071-a727-86b04667e33d)
+
+![2 2](https://github.com/user-attachments/assets/a71fe3ee-42d1-4cec-ae07-a7f2ac3373bf)
 
 # 9.Recommendation
 ### Scenario: 
 
 Alan begins the registration process by entering her email, creating a password, and filling out basic profile information. After completing her profile setup, the system prompts Alan to select 3 tags that best reflect her interests. A message on the screen reads: “Pick 3 tags that describe your interests so we can recommend relevant content and communities.” Alan is presented with a list of available tags organized by categories.Alan scrolls through the list and selects the following tags: Italian Cuisine,Spicy Food and Breakfast.After selecting her 3 tags, Alan clicks “Continue” to complete the registration process. The system processes her preferences and tailors her experience based on these tags.Upon completing her registration, Alan is directed to the main feed. The system immediately shows her personalized recommendations:Posts, Communities.
+
+![3 1](https://github.com/user-attachments/assets/8c547190-b21d-4ce7-94e8-96f47911516f)
+![3 2](https://github.com/user-attachments/assets/a2eef9ee-9bb1-4ce2-85aa-1901d0c15771)
+![3 3](https://github.com/user-attachments/assets/c2c51122-d31b-4dd2-93d7-eb6f1afa5123)
+![3 4](https://github.com/user-attachments/assets/f416ddfd-4ac2-4be3-9f92-ef348f05f5a1)
+![3 5](https://github.com/user-attachments/assets/a0556e97-d0a0-45dd-b20c-8b61436cd608)
+
+
+
+
