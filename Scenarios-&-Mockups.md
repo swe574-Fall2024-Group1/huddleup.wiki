@@ -174,6 +174,14 @@ Alan begins the registration process by entering her email, creating a password,
 ![3 4](https://github.com/user-attachments/assets/f416ddfd-4ac2-4be3-9f92-ef348f05f5a1)
 ![3 5](https://github.com/user-attachments/assets/a0556e97-d0a0-45dd-b20c-8b61436cd608)
 
+### Scenario: 
+David discovers new communities through HuddleUp’s recommendation system. The recommendations are relevant due to their shared tags with communities he already follows, and the platform helps him find both popular, active communities and new, exciting groups to join. By using the prioritized recommendation system, David stays engaged and connected to new communities that align with his passions.
+
+![Group 28](https://github.com/user-attachments/assets/1c4a183c-ec04-431d-b771-cf001430c8aa)
+![Group 29](https://github.com/user-attachments/assets/aa434c99-c3ce-4d90-ad16-759dc3e20e20)
+
+
+
 
 
 
