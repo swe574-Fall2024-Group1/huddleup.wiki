@@ -163,6 +163,14 @@ Sarah logs into the HuddleUp app and navigates to the "Travel for Food" communit
 
 ![2 2](https://github.com/user-attachments/assets/a71fe3ee-42d1-4cec-ae07-a7f2ac3373bf)
 
+### Scenario:
+Adam discovers new posts through HuddleUp's tag system. He filters by selecting the tag street food.
+
+![Group 30](https://github.com/user-attachments/assets/4618b16c-35f8-4024-857f-99d1b0433d68)
+![Group 31](https://github.com/user-attachments/assets/147cbe00-f82c-43e4-b946-3200d59a6b3e)
+
+
+
 # 9.Recommendation
 ### Scenario: 
 
