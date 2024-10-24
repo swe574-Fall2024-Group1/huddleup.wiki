@@ -1,7 +1,6 @@
 # 1.User Profile
-## Scenario: 
-Badges that user earned from different communities are listed on the user profile page.
 
+Scenario: Badges that user earned from different communities are listed on the user profile page.
 
 ![w1](https://github.com/user-attachments/assets/ad00dd35-6e86-4bf5-a3ce-bc3464bc7da7)
 ![w2](https://github.com/user-attachments/assets/15397706-deee-4b67-bbf7-6a9e0f8fe209)
@@ -15,14 +14,14 @@ The community owner Alan wants to create a Community Specific Badge, therefore h
 
 ![w5](https://github.com/user-attachments/assets/a21d12a6-22aa-42f2-bcec-3a8783d43762)
 ## Community Specific Badges - Automatic Badges with Predefined Criteria Scenario:
-### Scenario 1:
-The community owner Alan, creates community specific badge for the community Travel for Food.
+
+Scenario 1: The community owner Alan, creates community specific badge for the community Travel for Food.
 ![Group 9](https://github.com/user-attachments/assets/d1432615-3232-4ce8-8477-7ded0c98e0fd)
 Ali has been a member of HuddleUp for a while now, primarily engaging with the “Travel for Food” community. He has been posting food recommendations from different locations.When he posted Köskeroglu post, he has earned the "Gourmet" badge, which is given to users by specifically posting food recommendations from 30 different locations.
 ![Group 4](https://github.com/user-attachments/assets/9d320c4b-d3c2-405c-aa2a-1cff0ad5c85b)
 ![Group 26 (1)](https://github.com/user-attachments/assets/b8484aca-0525-4404-9de2-1c7d8f00103a)
-### Scenario 2:
-The community owner Fred, creates community specific badge for the community Chill Soundscape.
+
+Scenario 2: The community owner Fred, creates community specific badge for the community Chill Soundscape.
 ![w7](https://github.com/user-attachments/assets/96c42f47-08d0-46df-83fa-366a787c937c)
 
 Sarah, a passionate ambient music creator, posts her music composition “Echoes of Yesterday”. As days pass, Sarah's post gains attention. The upvotes climbs to 1,000. Therefore, the system assigns "Soul Whisperer" badge to her.
@@ -30,15 +29,15 @@ Sarah, a passionate ambient music creator, posts her music composition “Echoes
 ![w8](https://github.com/user-attachments/assets/20ec15f3-103c-4a2b-94b4-eec53d3277f3)
 
 ## Community Specific Badges - Manual Badges:
-### Scenario: 
-In the "Healthy Living" community, owner Jamie decides to award the "Creative Genius" badge to member Alex for consistently sharing innovative recipes that have garnered enthusiastic responses from other members.
+
+Scenario: In the "Healthy Living" community, owner Jamie decides to award the "Creative Genius" badge to member Alex for consistently sharing innovative recipes that have garnered enthusiastic responses from other members.
 After noticing that Alex's unique smoothie recipes not only received over 100 upvotes but also sparked a lively discussion on nutrient combinations, Jamie opens the badge assignment modal.
 
 ![w9](https://github.com/user-attachments/assets/6f0d2502-126d-4f6c-9796-c0deaf6f5bf3)
 
 # 4.Tags
-### Scenario: 
-Ali logs into the HuddleUp app and navigates to the "Travel for Food" community. From there, they click on the "Tags" button for managing tags.Within the  panel, Ali finds the "Tags" section. This section allows community member to create and manage tags that users can apply to their posts.Ali clicks on the "Create New Tag" button and enters the following information: Tag Name: "Turkish Street Food",Description: "We eat on the streets of Türkiye."After filling out the details, Ali saves the tag.Once the new tags are created, Ali drafts an announcement to the huddleup. The message explains the purpose of the new tags and encourages users to start tagging their posts accordingly for better visibility and organization.
+
+Scenario: Ali logs into the HuddleUp app and navigates to the "Travel for Food" community. From there, they click on the "Tags" button for managing tags.Within the  panel, Ali finds the "Tags" section. This section allows community member to create and manage tags that users can apply to their posts.Ali clicks on the "Create New Tag" button and enters the following information: Tag Name: "Turkish Street Food",Description: "We eat on the streets of Türkiye."After filling out the details, Ali saves the tag.Once the new tags are created, Ali drafts an announcement to the huddleup. The message explains the purpose of the new tags and encourages users to start tagging their posts accordingly for better visibility and organization.
 
 
 ![1](https://github.com/user-attachments/assets/2222d924-86c0-4258-b0d0-1f87635bece0)
@@ -54,8 +53,7 @@ Sarah logs into the HuddleUp app and navigates to the "Travel for Food" communit
 
 ![2 2](https://github.com/user-attachments/assets/a71fe3ee-42d1-4cec-ae07-a7f2ac3373bf)
 
-### Scenario:
-Adam discovers new posts through HuddleUp's tag system. He filters by selecting the tag street food.
+Scenario: Adam discovers new posts through HuddleUp's tag system. He filters by selecting the tag street food.
 
 ![Group 30](https://github.com/user-attachments/assets/4618b16c-35f8-4024-857f-99d1b0433d68)
 ![Group 31](https://github.com/user-attachments/assets/147cbe00-f82c-43e4-b946-3200d59a6b3e)
@@ -63,9 +61,8 @@ Adam discovers new posts through HuddleUp's tag system. He filters by selecting 
 
 
 # 5.Recommendation
-### Scenario: 
 
-Alan begins the registration process by entering her email, creating a password, and filling out basic profile information. After completing her profile setup, the system prompts Alan to select 3 tags that best reflect her interests. A message on the screen reads: “Pick 3 tags that describe your interests so we can recommend relevant content and communities.” Alan is presented with a list of available tags organized by categories.Alan scrolls through the list and selects the following tags: Italian Cuisine,Spicy Food and Breakfast.After selecting her 3 tags, Alan clicks “Continue” to complete the registration process. The system processes her preferences and tailors her experience based on these tags.Upon completing her registration, Alan is directed to the main feed. The system immediately shows her personalized recommendations:Posts, Communities.
+Scenario: Alan begins the registration process by entering her email, creating a password, and filling out basic profile information. After completing her profile setup, the system prompts Alan to select 3 tags that best reflect her interests. A message on the screen reads: “Pick 3 tags that describe your interests so we can recommend relevant content and communities.” Alan is presented with a list of available tags organized by categories.Alan scrolls through the list and selects the following tags: Italian Cuisine,Spicy Food and Breakfast.After selecting her 3 tags, Alan clicks “Continue” to complete the registration process. The system processes her preferences and tailors her experience based on these tags.Upon completing her registration, Alan is directed to the main feed. The system immediately shows her personalized recommendations:Posts, Communities.
 
 ![3 1](https://github.com/user-attachments/assets/8c547190-b21d-4ce7-94e8-96f47911516f)
 ![3 2](https://github.com/user-attachments/assets/a2eef9ee-9bb1-4ce2-85aa-1901d0c15771)
@@ -73,8 +70,7 @@ Alan begins the registration process by entering her email, creating a password,
 ![3 4](https://github.com/user-attachments/assets/f416ddfd-4ac2-4be3-9f92-ef348f05f5a1)
 ![3 5](https://github.com/user-attachments/assets/a0556e97-d0a0-45dd-b20c-8b61436cd608)
 
-### Scenario: 
-David discovers new communities through HuddleUp’s recommendation system. The recommendations are relevant due to their shared tags with communities he already follows, and the platform helps him find both popular, active communities and new, exciting groups to join. By using the prioritized recommendation system, David stays engaged and connected to new communities that align with his passions.
+Scenario: David discovers new communities through HuddleUp’s recommendation system. The recommendations are relevant due to their shared tags with communities he already follows, and the platform helps him find both popular, active communities and new, exciting groups to join. By using the prioritized recommendation system, David stays engaged and connected to new communities that align with his passions.
 
 ![Group 28](https://github.com/user-attachments/assets/1c4a183c-ec04-431d-b771-cf001430c8aa)
 ![Group 29](https://github.com/user-attachments/assets/aa434c99-c3ce-4d90-ad16-759dc3e20e20)
@@ -84,8 +80,8 @@ David discovers new communities through HuddleUp’s recommendation system. The 
 ---
 
 # 1. Coffee Fortune Telling
-## Scenario Overview
-A user joins a coffee fortune-telling community, uploads a photo of their coffee cup, and asks the community for opinions about their fortune based on the coffee grounds.
+
+Scenario: A user joins a coffee fortune-telling community, uploads a photo of their coffee cup, and asks the community for opinions about their fortune based on the coffee grounds.
 
 ### Step 1: Post Creation (Community-Specific Template)
 **"Create a Post"**
