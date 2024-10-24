@@ -4,6 +4,8 @@ This document outlines the functional requirements for a community-building plat
 
 ## 2. Functional Requirements
 
+The functional requirements for HuddleUp focus on authentication and user management, community management, post and content management, user engagement and analytics, community and user recommendation system, and badge system.
+
 ### 2.1 Authentication and User Management
 
 1. **User Registration and Login**  
