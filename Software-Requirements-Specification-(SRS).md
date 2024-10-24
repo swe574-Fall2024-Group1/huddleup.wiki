@@ -202,3 +202,5 @@ The platform shall support two types of badges, default badges and community spe
 This document consolidates the functional requirements for a community-building platform, including features for user authentication, profile management, community creation, content posting, and moderation. It emphasizes community engagement, content control, and user privacy while providing flexibility for different user roles and responsibilities.
 
 ---
+
+[SRS for M1 covered parts](https://docs.google.com/document/d/1hnuMbitSzb_vdQ4_ygvQ9weSAMKnsHUE1DyNN3DpwTY/edit?usp=sharing)
