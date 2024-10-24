@@ -1,7 +1,3 @@
-# Software Requirements Specification (SRS) for HuddleUp
-
----
-
 ## 1. Introduction
 
 This document outlines the functional requirements for a community-building platform. The platform supports various user roles and offers features for community creation, content posting, and moderation. It aims to facilitate dynamic engagement while ensuring privacy, moderation, and content control.
