@@ -1,4 +1,4 @@
-# Software Requirements Specification (SRS) for Community-Building Platform
+# Software Requirements Specification (SRS) for HuddleUp
 
 ---
 
